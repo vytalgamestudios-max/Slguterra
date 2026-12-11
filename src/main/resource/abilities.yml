@@ -1,0 +1,5 @@
+abilities:
+  fire_burst:
+    display-name: "<gold>Fire Burst"
+    cooldown-seconds: 8
+    
