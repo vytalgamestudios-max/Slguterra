@@ -1,0 +1,6 @@
+tournaments:
+  default:
+    min-players: 4
+    max-players: 32
+    format: SINGLE_ELIMINATION
+    registration-seconds: 300

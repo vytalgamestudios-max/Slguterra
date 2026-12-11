@@ -1,0 +1,16 @@
+database:
+  host: localhost
+  port: 3306
+  name: vytalslugterra
+  username: minecraft
+  password: CHANGE_ME
+  pool-size: 10
+  use-ssl: false
+settings:
+  starting-slug-limit: 3
+  collection-limit: 100
+  duel-invite-expiry-seconds: 30
+  autosave-interval-seconds: 300
+models:
+  provider: CUSTOM_RESOURCE_PACK
+  resource-pack-required: false

@@ -1,0 +1,24 @@
+name: VytalSlugterra
+version: 0.1.0
+main: com.vytal.slugterra.VytalSlugterra
+api-version: '1.21'
+author: Vytal Studios
+description: Modular Slugterra-inspired RPG systems for Paper.
+commands:
+  slugadmin:
+    description: Opens the administration GUI
+    usage: /slugadmin [create <id>|reload]
+    permission: vytalslugterra.admin
+  slugadmin:
+    description: Opens the VytalSlugterra administration GUI
+    usage: /slugadmin [create <id>|reload]
+    permission: vytalslugterra.admin
+  slug:
+    description: Main VytalSlugterra command
+    usage: /slug
+    aliases: [slugterra]
+permissions:
+  vytalslugterra.admin:
+    default: op
+  vytalslugterra.player:
+    default: true
