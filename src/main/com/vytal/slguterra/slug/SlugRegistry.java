@@ -41,5 +41,4 @@ public final class SlugRegistry {
         reload(); return true;
     }
     public Collection<SlugSpecies> all() { return Collections.unmodifiableCollection(species.values()); }
-      }
-          
+}
