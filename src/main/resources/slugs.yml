@@ -1,0 +1,21 @@
+slugs:
+  flopper:
+    display-name: "<gray>Flopper"
+    rarity: COMMON
+    element: NORMAL
+    max-level: 50
+    base-health: 20.0
+    base-power: 4.0
+    capture-weight: 60
+    model-id: "vytalslugterra:flopper"
+    abilities: []
+  infurnus:
+    display-name: "<gold>Infurnus"
+    rarity: LEGENDARY
+    element: FIRE
+    max-level: 50
+    base-health: 24.0
+    base-power: 9.0
+    capture-weight: 3
+    model-id: "vytalslugterra:infurnus"
+    abilities: [fire_burst]
